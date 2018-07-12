@@ -8,6 +8,5 @@ Hopefully this will be a fully fleshed-out wiki someday... but for now I just ha
 
 ## Game Simulator
 1. Edit your playtesting settings in the TabletopTestPlatform file. 
-2. From the command line in the PlayBook directory:
-
+2. Execute from the PlayBook dir:
 `mvn exec:java -Dexec.mainClass="com.schroetech.playbook.gamesession.TabletopTestPlatform"`
